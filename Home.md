@@ -6,7 +6,7 @@ Welcome to the ExecutionBroker wiki!
 
 ## GPU use cases
 * [General GPU cases](General-GPU-cases)
-* [Nvidia CUDA cases](Nvidia-GPU-cases)
+* [Nvidia GPU cases](Nvidia-GPU-cases)
 * [AMD GPU cases](AMD-GPU-cases)
 * [Apple GPU cases](Apple-GPU-cases)
 
