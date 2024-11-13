@@ -10,7 +10,13 @@ Welcome to the ExecutionBroker wiki!
 * [AMD GPU cases](AMD-GPU-cases)
 * [Apple GPU cases](Apple-GPU-cases)
 
+## Science platform cases
+* [CADC CANFAR](CANFAR-use-cases)
+* [JBO eMerlin cases](eMerlin-use-cases)
+* [AAO Data Central cases](DataCentral-use-cases)
+
 ## SKA specific use cases
 * [UK-SRC cases](UKSRC-use-cases)
-* [OZSRC cases](OZSRC-use-cases)
+* [AUS-SRC cases](AUSSRC-use-cases)
+
 
